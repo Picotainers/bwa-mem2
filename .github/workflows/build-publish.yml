@@ -1,6 +1,7 @@
 name: Build and Publish Distroless bwa-mem2
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
